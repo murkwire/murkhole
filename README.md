@@ -15,6 +15,22 @@
   </p>
 </div>
 
+<!-- USAGE -->
+## Usage
+
+You need [Rust](https://rustup.rs) and curl. Download a blocklist, then start Murkhole:
+
+```bash
+cargo run --release -- update
+cargo run --release
+```
+
+To see whether a domain is blocked, and why:
+
+```bash
+cargo run --release -- check ads.example.com
+```
+
 <!-- CONTRIBUTING -->
 ## Contributing
 
@@ -48,6 +64,7 @@ Other than that, your contribution will be treated the exact same as any other c
 ## Acknowledgments
 
 * [Pi-hole](https://github.com/pi-hole/pi-hole) | Inspired this project
+* [StevenBlack/hosts](https://github.com/StevenBlack/hosts) | Provides the default blocklist
 
 [contributors-shield]: https://img.shields.io/github/contributors/murkwire/murkhole.svg?style=for-the-badge
 [contributors-url]: https://github.com/murkwire/murkhole/graphs/contributors

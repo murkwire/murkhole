@@ -7,3 +7,5 @@ license = "BSD-3-Clause"
 repository = "https://github.com/murkwire/murkhole"
 
 [dependencies]
+clap = { version = "4.6.10", features = ["derive"] }
+tokio = { version = "1.55.0", features = ["rt-multi-thread", "macros", "net", "time", "io-util"] }
